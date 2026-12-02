@@ -1,15 +1,15 @@
 {
   # std:rolling-begin
-  version = "GE-Proton11-15";
+  version = "GE-Proton11-16";
   # std:variants-begin
   variants = {
     aarch64 = {
-      url = "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-15/GE-Proton11-15-aarch64.tar.gz";
-      hash = "sha256-FyWVntZ8JZmR9nh8byd2zzrd3ZERddn/b8hzBotCBgY=";
+      url = "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-16/GE-Proton11-16-aarch64.tar.gz";
+      hash = "sha256-JLr6mfyq0JWr/eWZiEy+mEOjHbwwI2hlUvM2mLJRzis=";
     };
     x86_64 = {
-      url = "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-15/GE-Proton11-15-x86_64.tar.gz";
-      hash = "sha256-JB9T6eHdrsDPg91IoAdQ9OHpRzGLRj/rSwBkUOF5miw=";
+      url = "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-16/GE-Proton11-16-x86_64.tar.gz";
+      hash = "sha256-AIv3wdmorDzC0usW8A2slIDKfGvUGHWm1w0TmFEudWo=";
     };
   };
   # std:variants-end
