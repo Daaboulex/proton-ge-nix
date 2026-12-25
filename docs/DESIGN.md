@@ -16,9 +16,17 @@ to use it.
 A Nix flake that fetches the prebuilt GE-Proton release tarballs and exposes
 them as two-output packages (`out` + `steamcompattool`) in the nixpkgs
 `proton-ge-bin` shape, so they drop straight into
-`programs.steam.extraCompatPackages`. It exists alongside nixpkgs' own
-`proton-ge-bin` for one reason: the daily update tracker here follows upstream
-releases directly, with no nixpkgs maintainer-merge lag.
+`programs.steam.extraCompatPackages`.
+
+nixpkgs' own `proton-ge-bin` is one release, as the x86_64 and the aarch64 build.
+This flake adds three things:
+
+- The daily updater follows upstream's releases directly, so a new one does not
+  wait for a merge into nixpkgs.
+- Each major line has a channel, so an older line can stay installed next to the
+  newest.
+- `proton-ge-x86_64` is the x86_64 build on aarch64 too, for an x86 Steam client
+  running under FEX.
 
 ## What this flake carries
 

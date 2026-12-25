@@ -4,8 +4,12 @@
 [GloriousEggroll](https://github.com/GloriousEggroll) is Valve's Proton with
 additional patches for games Valve's builds do not cover yet. This flake
 packages its prebuilt releases for NixOS, in the shape
-`programs.steam.extraCompatPackages` takes. It follows upstream's releases
-daily, for anyone who wants a new release without waiting for nixpkgs.
+`programs.steam.extraCompatPackages` takes.
+
+nixpkgs carries GE-Proton too, as `proton-ge-bin`: one release, as the x86_64
+and the aarch64 build. This flake adds a channel for each major line, and the
+x86_64 build on aarch64 for an x86 Steam client under FEX. It follows upstream's
+releases daily, for anyone who wants a new release without waiting for nixpkgs.
 
 It provides packages for `x86_64-linux` and `aarch64-linux`. The flake's check
 builds every release offered on the machine it runs on and confirms each one
