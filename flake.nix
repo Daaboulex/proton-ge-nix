@@ -28,10 +28,8 @@
         inherit (pkgs.lib.importJSON ./.github/update.json) majorPattern;
         buildOf = tag: pkgs.lib.head (builtins.match "GE-Proton[0-9]+-(.*)" tag);
         assetUrl =
-          tag: token:
-          "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/${tag}/${tag}${
-            if token == "x86_64" then "" else "-${token}"
-          }.tar.gz";
+          tag: _token:
+          "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/${tag}/${tag}.tar.gz";
         variantsOf = release: release.variants;
         tokens = {
           x86_64 = {

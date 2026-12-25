@@ -31,8 +31,13 @@ major line.
 
 | Attribute | What it is | System |
 |---|---|---|
-| `proton-ge` (`packages.default`, `pkgs.proton-ge`) | the host's own build: `GE-ProtonX-Y.tar.gz` on `x86_64-linux`, `GE-ProtonX-Y-aarch64.tar.gz` on `aarch64-linux` | both |
+| `proton-ge` (`packages.default`, `pkgs.proton-ge`) | the host's own build: `GE-ProtonX-Y-x86_64.tar.gz` on `x86_64-linux`, `GE-ProtonX-Y-aarch64.tar.gz` on `aarch64-linux` | both |
 | `proton-ge-x86_64` | the x86_64 tarball on a host of either architecture, for an x86 Steam client running under FEX on aarch64; on `x86_64-linux` it is the same derivation as `proton-ge` | both |
+
+Up to GE-Proton11-3 the x86_64 asset has no architecture in its name,
+`GE-ProtonX-Y.tar.gz`. The pinned releases are that old, and `assetUrl` in
+[flake.nix](../flake.nix) builds their URL. A release the updater writes carries
+its URLs in [`sources.nix`](../sources.nix).
 
 ## Channels
 
