@@ -15,10 +15,6 @@
     "assetSuffix": ".tar.gz",
     "defaultVariant": "x86_64"
   },
-  "verify": {
-    "binary": null,
-    "check": "eval"
-  },
   "description": "GE-Proton packaged for NixOS - rolling latest plus a pinned channel per major, tracking upstream daily",
   "topics": [
     "nix",
